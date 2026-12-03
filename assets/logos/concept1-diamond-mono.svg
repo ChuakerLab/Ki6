@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="c1-mono-title">
+  <title id="c1-mono-title">InkBird Monochrome Icon - Diamond Core</title>
+  <!-- 单色版本（适合 macOS 模板图标或黑白印刷） -->
+  <path fill="#14131B" fill-rule="evenodd" d="M64,16 L112,64 L64,112 L16,64 Z M64,38 L38,64 L64,90 L90,64 Z"/>
+  <polygon points="64,50 78,64 64,78 50,64" fill="#14131B"/>
+</svg>

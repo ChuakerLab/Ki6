@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="c3-mono-title">
+  <title id="c3-mono-title">InkBird Monochrome Icon - Pulse Monogram</title>
+  <g fill="#14131B">
+    <rect x="20" y="24" width="33" height="11" rx="1"/>
+    <rect x="31" y="24" width="13" height="60" rx="1"/>
+    <rect x="20" y="73" width="33" height="11" rx="1"/>
+  </g>
+  <path fill="#14131B" fill-rule="evenodd" d="M66,24 L94,24 L106,35 L106,49 L99,55 L106,61 L106,80 L94,84 L66,84 Z M79,36 L79,48 L93,48 L93,36 Z M79,61 L79,72 L93,72 L93,61 Z"/>
+  <polyline points="22,102 44,102 50,94 57,108 64,91 71,102 106,102" fill="none" stroke="#14131B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

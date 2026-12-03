@@ -1,0 +1,213 @@
+/*
+  Localizable.strings
+  InkBird
+
+  English Localizations
+*/
+
+// MARK: - App Info
+"app.name" = "InkBird";
+"app.description" = "A powerful macOS system toolkit";
+
+// MARK: - Tab Titles
+"tab.process" = "Process Manager";
+"tab.file" = "File Manager";
+"tab.clipboard" = "Clipboard";
+"tab.monitor" = "System Monitor";
+
+// MARK: - Process Manager
+"process.title" = "Process Manager";
+"process.refresh" = "Refresh";
+"process.search.placeholder" = "Search by name, PID or port";
+"process.pid" = "PID";
+"process.name" = "Process Name";
+"process.port" = "Listening Port";
+"process.kill.confirm" = "Are you sure you want to terminate process %@ (PID: %@)?";
+"process.kill.title" = "Confirm Process Termination";
+"process.path.title" = "Full Path";
+"process.context.copyPath" = "Copy Full Path";
+"process.context.viewPath" = "View Full Path";
+"process.context.kill" = "Terminate Process %@ (%@)";
+
+// MARK: - File Manager
+"file.title" = "File Manager";
+"file.newFolder" = "New Folder";
+"file.search.placeholder" = "Search files";
+"file.column.name" = "Name";
+"file.column.size" = "Size";
+"file.column.modified" = "Modified";
+"file.path.label" = "Current path";
+"file.path.placeholder" = "Type a path and press Enter";
+"file.path.notFound" = "Path not found: %@";
+"file.path.readFailed" = "Cannot read this directory: %@";
+"file.open" = "Open";
+"file.openFolder" = "Enter Folder";
+"file.rename" = "Rename";
+"file.delete" = "Delete";
+"file.reveal" = "Show in File Manager";
+"file.delete.confirm" = "Are you sure you want to delete %@? The file will be moved to Trash.";
+"file.delete.title" = "Confirm Deletion";
+"file.newFolder.title" = "New Folder";
+"file.newFolder.placeholder" = "Folder name";
+"file.rename.title" = "Rename";
+
+// MARK: - Clipboard Manager
+"clipboard.title" = "Clipboard";
+"clipboard.current" = "Current Clipboard";
+"clipboard.history" = "History";
+"clipboard.column.type" = "Type";
+"clipboard.column.time" = "Time";
+"clipboard.search.placeholder" = "Search history";
+"clipboard.clear" = "Clear";
+"clipboard.clearHistory" = "Clear History";
+"clipboard.empty" = "No history yet";
+"clipboard.copy" = "Copy";
+"clipboard.delete" = "Delete";
+"clipboard.type.text" = "Text";
+"clipboard.type.image" = "Image";
+"clipboard.type.url" = "URL";
+"clipboard.empty" = "(Empty)";
+
+// MARK: - System Monitor
+
+// MARK: - Menu Bar
+"menubar.title" = "InkBird";
+"menubar.open" = "Open InkBird";
+"menubar.quit" = "Quit";
+
+// MARK: - Settings
+"settings.title" = "Settings";
+"settings.appearance" = "Appearance";
+"settings.theme.mode" = "Theme Mode";
+"settings.theme.system" = "Follow System";
+"settings.theme.light" = "Light Mode";
+"settings.theme.dark" = "Dark Mode";
+"settings.theme.custom" = "Custom Theme";
+"settings.performance" = "Performance";
+"settings.refresh.interval" = "Auto Refresh Interval";
+"settings.about" = "About";
+"settings.version" = "Version";
+"settings.bundleId" = "Bundle ID";
+"settings.copyright" = "Copyright";
+"settings.enableMenuBar" = "Enable Menu Bar Mode";
+"settings.enableMenuBar.windows" = "Enable Tray Mode";
+"settings.menuBar.hint" = "When enabled, the app no longer takes a Dock slot and lives in the menu bar";
+"settings.menuBar.hint.windows" = "When enabled, the app no longer takes a taskbar slot and lives in the tray";
+"settings.autoLaunch" = "Launch at Login";
+"settings.autoLaunch.hint" = "When enabled, app starts automatically when you log in";
+"settings.startup" = "Startup";
+"settings.globalShortcut" = "Global Shortcut";
+"settings.globalShortcut.hint" = "Press Cmd+L to activate app quickly";
+"settings.globalShortcut.hint.windows" = "Press Ctrl+Alt+L to activate app quickly";
+"settings.processLimit" = "Process List Limit";
+"settings.noLimit" = "No Limit";
+"settings.networkMonitor" = "Network Monitor";
+"settings.performance.hint" = "Lower refresh rate and limits reduce CPU usage";
+
+// MARK: - Common
+"common.cancel" = "Cancel";
+"common.confirm" = "Confirm";
+"common.delete" = "Delete";
+"common.create" = "Create";
+"common.close" = "Close";
+"common.copy" = "Copy";
+"common.save" = "Save";
+
+// MARK: - Themes
+"theme.default" = "Default";
+"theme.ocean" = "Ocean";
+"theme.forest" = "Forest";
+"theme.sunset" = "Sunset";
+"theme.custom" = "Custom";
+
+// MARK: - View Menu
+"view.menu" = "View";
+
+// MARK: - InkBird branding
+"app.brand" = "INKBIRD";
+"app.tagline" = "DESKTOP SYSTEM TOOLBOX";
+"app.subtitle" = "InkBird · Rust rewrite";
+
+"nav.process" = "Processes";
+"nav.file" = "Files";
+"nav.clipboard" = "Clipboard";
+
+"common.search" = "Search";
+"common.all" = "All";
+"common.none" = "None";
+"common.yes" = "Yes";
+"common.no" = "No";
+"common.open" = "Open";
+"common.more" = "More";
+"common.loading" = "Loading";
+"common.empty" = "No data";
+"common.back" = "Back";
+"common.done" = "Done";
+
+"bottom.cpu" = "CPU";
+"bottom.memory" = "Memory";
+"bottom.disk" = "Disk";
+"bottom.cpuLoad" = "CPU Load";
+"bottom.processes" = "Processes";
+"bottom.network" = "Network";
+
+"process.empty" = "No matching processes";
+"process.count" = "%@ processes";
+"process.kill.done" = "Terminated %@";
+"process.kill.failed" = "Failed to terminate; administrator rights may be required";
+
+"file.newFile" = "New File";
+"file.copyPath" = "Copy Path";
+"file.enterFolder" = "Enter Folder";
+"file.newFolder.hint" = "Right-click empty space to create a file or folder";
+"file.rename.hint" = "Enter a new name";
+"file.created" = "Created %@";
+"file.deleted" = "Moved to Trash";
+"file.renamed" = "Renamed to %@";
+"file.failed" = "Operation failed";
+
+"clipboard.copied" = "Copied to clipboard";
+"clipboard.copy.failed" = "Failed to copy to clipboard";
+"clipboard.deleted" = "Deleted";
+"clipboard.history.count" = "%@ items";
+"clipboard.type.text" = "Text";
+
+
+"settings.accent" = "Accent";
+"settings.accent.signal" = "Signal Red";
+"settings.accent.haze" = "Haze Blue";
+"settings.accent.moss" = "Moss Green";
+"settings.accent.amber" = "Amber";
+"settings.locale" = "Language";
+"settings.theme.mode" = "Theme Mode";
+"settings.theme.system" = "Follow System";
+"settings.theme.light" = "Light Mode";
+"settings.theme.dark" = "Dark Mode";
+"settings.general" = "General";
+
+
+"menubar.open" = "Open InkBird";
+"menubar.quit" = "Quit";
+"menubar.title" = "InkBird";
+
+// MARK: - Native Menu Bar (macOS predefined items)
+// These keys let every native menu-bar entry follow the app language. muda 0.20
+// hard-codes the title via initWithTitle: and never follows the system language,
+// so we have to supply the copy ourselves. The three app-name-bearing entries
+// (About / Hide / Quit) are assembled as "<verb> InkBird" on the Rust side.
+"menubar.edit" = "Edit";
+"menubar.view" = "View";
+"menubar.window" = "Window";
+"menubar.hide" = "Hide";
+"menubar.hideOthers" = "Hide Others";
+"menubar.showAll" = "Show All";
+"menubar.quitApp" = "Quit";
+"edit.undo" = "Undo";
+"edit.redo" = "Redo";
+"edit.cut" = "Cut";
+"edit.copy" = "Copy";
+"edit.paste" = "Paste";
+"edit.selectAll" = "Select All";
+"window.minimize" = "Minimize";
+"window.close" = "Close Window";
+"view.fullscreen" = "Toggle Full Screen";

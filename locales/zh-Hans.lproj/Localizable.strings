@@ -1,0 +1,212 @@
+/*
+  Localizable.strings
+  InkBird (墨羽守望)
+
+  Simplified Chinese Localizations
+*/
+
+// MARK: - App Info
+"app.name" = "墨羽守望";
+"app.description" = "功能强大的桌面系统工具箱";
+
+// MARK: - Tab Titles
+"tab.process" = "进程管理";
+"tab.file" = "文件管理";
+"tab.clipboard" = "剪贴板";
+"tab.monitor" = "系统监控";
+
+// MARK: - Process Manager
+"process.title" = "进程管理";
+"process.refresh" = "刷新";
+"process.search.placeholder" = "搜索进程名称、PID 或端口号";
+"process.pid" = "PID";
+"process.name" = "进程名称";
+"process.port" = "监听端口";
+"process.kill.confirm" = "确定要结束进程 %@ (PID: %@) 吗？";
+"process.kill.title" = "确认结束进程";
+"process.path.title" = "完整路径";
+"process.context.copyPath" = "复制完整路径";
+"process.context.viewPath" = "查看完整路径";
+"process.context.kill" = "结束进程 %@ (%@)";
+
+// MARK: - File Manager
+"file.title" = "文件管理";
+"file.newFolder" = "新建文件夹";
+"file.search.placeholder" = "搜索文件";
+"file.column.name" = "名称";
+"file.column.size" = "大小";
+"file.column.modified" = "修改时间";
+"file.path.label" = "当前路径";
+"file.path.placeholder" = "输入路径，回车跳转";
+"file.path.notFound" = "路径不存在：%@";
+"file.path.readFailed" = "无法读取该目录：%@";
+"file.open" = "打开";
+"file.openFolder" = "进入文件夹";
+"file.rename" = "重命名";
+"file.delete" = "删除";
+"file.reveal" = "在文件管理器中显示";
+"file.delete.confirm" = "确定要删除 %@ 吗？文件将被移到废纸篓。";
+"file.delete.title" = "确认删除";
+"file.newFolder.title" = "新建文件夹";
+"file.newFolder.placeholder" = "文件夹名称";
+"file.rename.title" = "重命名";
+
+// MARK: - Clipboard Manager
+"clipboard.title" = "剪贴板管理";
+"clipboard.current" = "当前剪贴板";
+"clipboard.history" = "历史记录";
+"clipboard.column.type" = "类型";
+"clipboard.column.time" = "时间";
+"clipboard.search.placeholder" = "搜索历史记录";
+"clipboard.clear" = "清空";
+"clipboard.clearHistory" = "清空历史";
+"clipboard.empty" = "暂无历史记录";
+"clipboard.copy" = "复制";
+"clipboard.delete" = "删除";
+"clipboard.type.text" = "文本";
+"clipboard.type.image" = "图片";
+"clipboard.type.url" = "链接";
+"clipboard.empty" = "（空）";
+
+// MARK: - System Monitor
+
+// MARK: - Menu Bar
+"menubar.title" = "墨羽守望";
+"menubar.open" = "打开墨羽守望";
+"menubar.quit" = "退出";
+
+// MARK: - Settings
+"settings.title" = "设置";
+"settings.appearance" = "外观";
+"settings.theme.mode" = "主题模式";
+"settings.theme.system" = "跟随系统";
+"settings.theme.light" = "浅色模式";
+"settings.theme.dark" = "深色模式";
+"settings.theme.custom" = "自定义主题";
+"settings.performance" = "性能";
+"settings.refresh.interval" = "自动刷新间隔";
+"settings.about" = "关于";
+"settings.version" = "版本";
+"settings.bundleId" = "Bundle ID";
+"settings.copyright" = "版权";
+"settings.enableMenuBar" = "启用菜单栏模式";
+"settings.enableMenuBar.windows" = "启用托盘模式";
+"settings.menuBar.hint" = "启用后应用不再占用 Dock 图标位置，只在菜单栏常驻";
+"settings.menuBar.hint.windows" = "启用后应用不再占用任务栏图标位置，只在托盘常驻";
+"settings.autoLaunch" = "开机自启动";
+"settings.autoLaunch.hint" = "启用后，应用将在登录时自动启动";
+"settings.startup" = "启动项";
+"settings.globalShortcut" = "全局快捷键";
+"settings.globalShortcut.hint" = "启用后按 ⌘+L 可快速呼出应用";
+"settings.globalShortcut.hint.windows" = "启用后按 Ctrl+Alt+L 可快速呼出应用";
+"settings.processLimit" = "进程列表上限";
+"settings.noLimit" = "无限制";
+"settings.networkMonitor" = "网络监控";
+"settings.performance.hint" = "降低刷新频率和限制可减少 CPU 占用";
+
+// MARK: - Common
+"common.cancel" = "取消";
+"common.confirm" = "确认";
+"common.delete" = "删除";
+"common.create" = "创建";
+"common.close" = "关闭";
+"common.copy" = "复制";
+"common.save" = "保存";
+
+// MARK: - Themes
+"theme.default" = "默认";
+"theme.ocean" = "海洋";
+"theme.forest" = "森林";
+"theme.sunset" = "日落";
+"theme.custom" = "自定义";
+
+// MARK: - View Menu
+"view.menu" = "视图";
+
+// MARK: - InkBird 品牌
+"app.brand" = "INKBIRD";
+"app.tagline" = "DESKTOP SYSTEM TOOLBOX";
+"app.subtitle" = "墨羽守望 · InkBird";
+
+"nav.process" = "进程管理";
+"nav.file" = "文件管理";
+"nav.clipboard" = "剪贴板";
+
+"common.search" = "搜索";
+"common.all" = "全部";
+"common.none" = "无";
+"common.yes" = "是";
+"common.no" = "否";
+"common.open" = "打开";
+"common.more" = "更多";
+"common.loading" = "加载中";
+"common.empty" = "暂无数据";
+"common.back" = "返回";
+"common.done" = "完成";
+
+"bottom.cpu" = "CPU";
+"bottom.memory" = "内存";
+"bottom.disk" = "磁盘";
+"bottom.cpuLoad" = "CPU 负载";
+"bottom.processes" = "进程";
+"bottom.network" = "网络";
+
+"process.empty" = "没有匹配的进程";
+"process.count" = "共 %@ 个进程";
+"process.kill.done" = "已结束进程 %@";
+"process.kill.failed" = "结束进程失败，可能需要管理员权限";
+
+"file.newFile" = "新建文件";
+"file.copyPath" = "复制路径";
+"file.enterFolder" = "进入文件夹";
+"file.newFolder.hint" = "右键空白处可新建文件或文件夹";
+"file.rename.hint" = "输入新的文件名";
+"file.created" = "已创建 %@";
+"file.deleted" = "已移到废纸篓";
+"file.renamed" = "已重命名为 %@";
+"file.failed" = "操作失败";
+
+"clipboard.copied" = "已复制到剪贴板";
+"clipboard.copy.failed" = "复制到剪贴板失败";
+"clipboard.deleted" = "已删除";
+"clipboard.history.count" = "共 %@ 条历史";
+"clipboard.type.text" = "文本";
+
+
+"settings.accent" = "强调色";
+"settings.accent.signal" = "信号红";
+"settings.accent.haze" = "雾蓝";
+"settings.accent.moss" = "苔绿";
+"settings.accent.amber" = "琥珀";
+"settings.locale" = "界面语言";
+"settings.theme.mode" = "主题模式";
+"settings.theme.system" = "跟随系统";
+"settings.theme.light" = "浅色模式";
+"settings.theme.dark" = "深色模式";
+"settings.general" = "通用";
+
+
+"menubar.open" = "打开墨羽守望";
+"menubar.quit" = "退出";
+"menubar.title" = "墨羽守望";
+
+// MARK: - Native Menu Bar (macOS 预定义菜单项)
+// 这些 key 让原生菜单栏的**全部**条目都能跟随应用语言。muda 0.20 用
+// initWithTitle: 写死标题，不会跟随系统语言，只能由我们自己提供文案。
+// 带应用名的三项（关于 / 隐藏 / 退出）在 Rust 侧拼成「<动词> 墨羽守望」。
+"menubar.edit" = "编辑";
+"menubar.view" = "视图";
+"menubar.window" = "窗口";
+"menubar.hide" = "隐藏";
+"menubar.hideOthers" = "隐藏其他";
+"menubar.showAll" = "显示全部";
+"menubar.quitApp" = "退出";
+"edit.undo" = "撤销";
+"edit.redo" = "重做";
+"edit.cut" = "剪切";
+"edit.copy" = "拷贝";
+"edit.paste" = "粘贴";
+"edit.selectAll" = "全选";
+"window.minimize" = "最小化";
+"window.close" = "关闭窗口";
+"view.fullscreen" = "全屏";
