@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" width="420" height="80" role="img" aria-labelledby="c3-horiz-title">
+  <title id="c3-horiz-title">InkBird Horizontal Logo - Pulse Monogram</title>
+  <rect width="420" height="80" rx="8" fill="#0F0E15" stroke="#2D2B38" stroke-width="1"/>
+  <!-- Icon -->
+  <g transform="translate(16, 12) scale(0.4375)">
+    <rect x="4" y="4" width="120" height="120" rx="22" fill="#16151E" stroke="#2D2B38" stroke-width="2"/>
+    <g fill="#F3EDE2">
+      <rect x="22" y="28" width="32" height="10" rx="1"/>
+      <rect x="32" y="28" width="12" height="58" rx="1"/>
+      <rect x="22" y="76" width="32" height="10" rx="1"/>
+    </g>
+    <path fill="#F3EDE2" fill-rule="evenodd" d="M66,28 L92,28 L104,38 L104,50 L98,55 L104,60 L104,80 L92,86 L66,86 Z M78,39 L78,49 L91,49 L91,39 Z M78,60 L78,76 L91,76 L91,60 Z"/>
+    <polygon points="98,16 103,21 98,26 93,21" fill="#F43D3F"/>
+    <polyline points="24,102 44,102 50,94 57,108 64,91 71,102 104,102" fill="none" stroke="#F43D3F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <line x1="86" y1="20" x2="86" y2="60" stroke="#2D2B38" stroke-width="1"/>
+  <text x="104" y="45" font-family="'Anton', 'Impact', 'Arial Black', sans-serif" font-size="32" letter-spacing="3.5" fill="#F3EDE2">INKBIRD</text>
+  <polygon points="262,34 267,39 262,44 257,39" fill="#F43D3F"/>
+  <text x="277" y="43" font-family="'Geist Mono', 'SF Mono', 'Menlo', monospace" font-size="11" letter-spacing="1.5" fill="#918F9E">SYSTEM MONITOR</text>
+  <text x="104" y="61" font-family="'Geist Mono', 'SF Mono', 'Menlo', monospace" font-size="9.5" letter-spacing="1.2" fill="#5D5B66">// 01 ◆ FAST · MINIMAL · NATIVE</text>
+</svg>

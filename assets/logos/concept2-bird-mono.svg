@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="c2-mono-title">
+  <title id="c2-mono-title">InkBird Monochrome Icon - 墨羽守望</title>
+  <!-- 单色剪影版（可直接用于 macOS 菜单栏模板图标或浅色底） -->
+  <polygon points="20,88 42,66 42,88 20,110" fill="#14131B"/>
+  <path fill="#14131B" fill-rule="evenodd" d="M44,86 L44,52 L70,26 L90,26 L98,34 L112,38 L94,45 L89,54 L68,86 Z M82,34 L78,38 L82,42 L86,38 Z"/>
+</svg>

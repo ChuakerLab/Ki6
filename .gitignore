@@ -1,0 +1,31 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+*.pdb
+
+# macOS
+.DS_Store
+
+# 打包产物
+*.app/
+dist/
+build/
+
+# Tauri 生成的 ACL / 权限 schema（构建产物，可再生）
+src-tauri/gen/schemas/
+
+# Tauri 构建产物（cargo 工作区根在仓库根，但独立构建 src-tauri 时会落在这里）
+src-tauri/target/
+src-tauri/gen/
+
+# 图标源图（由 scripts/make-icon.mjs 生成，可再生）
+scripts/icon-source.png
+
+# Superpowers 工作区（worktree 与 SDD 台账）
+.worktrees/
+.superpowers/
+
+# Node / 前端
+node_modules/
+frontend/dist/
+.vite/

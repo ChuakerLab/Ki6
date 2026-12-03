@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="c3-icon-title c3-icon-desc">
+  <title id="c3-icon-title">InkBird Logo - Pulse Monogram</title>
+  <desc id="c3-icon-desc">Industrial IB geometric monogram in cream with a crimson CPU sparkline pulse and diamond accent on dark ink background.</desc>
+  <!-- Ink 底座 -->
+  <rect x="4" y="4" width="120" height="120" rx="22" fill="#0F0E15" stroke="#2D2B38" stroke-width="1.5"/>
+  <!-- 工业 I 字母（纯矢量路径，不依赖外部字体） -->
+  <g fill="#F3EDE2">
+    <rect x="22" y="28" width="32" height="10" rx="1"/>
+    <rect x="32" y="28" width="12" height="58" rx="1"/>
+    <rect x="22" y="76" width="32" height="10" rx="1"/>
+  </g>
+  <!-- 工业 B 字母（紧凑方正结构，呼应 Anton 字体；evenodd 挖出两个字怀） -->
+  <path fill="#F3EDE2" fill-rule="evenodd" d="M66,28 L92,28 L104,38 L104,50 L98,55 L104,60 L104,80 L92,86 L66,86 Z M78,39 L78,49 L91,49 L91,39 Z M78,60 L78,76 L91,76 L91,60 Z"/>
+  <!-- 右上角朱红菱形徽记 ◆ -->
+  <polygon points="98,16 103,21 98,26 93,21" fill="#F43D3F"/>
+  <!-- 底部系统负载脉冲折线（呼应底栏 Sparkline） -->
+  <polyline points="24,102 44,102 50,94 57,108 64,91 71,102 104,102" fill="none" stroke="#F43D3F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

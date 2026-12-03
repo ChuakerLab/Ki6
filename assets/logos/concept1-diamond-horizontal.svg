@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" width="420" height="80" role="img" aria-labelledby="c1-horiz-title c1-horiz-desc">
+  <title id="c1-horiz-title">InkBird Horizontal Logo - Diamond Core</title>
+  <desc id="c1-horiz-desc">InkBird horizontal lockup with geometric diamond icon and industrial wordmark on dark ink background.</desc>
+  <rect width="420" height="80" rx="8" fill="#0F0E15" stroke="#2D2B38" stroke-width="1"/>
+  <!-- Icon -->
+  <g transform="translate(16, 12) scale(0.4375)">
+    <rect x="4" y="4" width="120" height="120" rx="22" fill="#16151E" stroke="#2D2B38" stroke-width="2"/>
+    <path d="M20,64 L35,49 L42,56 L71,27 L108,64 L93,79 L86,72 L57,101 Z" fill="#F43D3F"/>
+    <polygon points="64,44 84,64 64,84 44,64" fill="#F3EDE2"/>
+    <polygon points="64,57 71,64 64,71 57,64" fill="#F43D3F"/>
+  </g>
+  <!-- 1px 垂直分隔线 -->
+  <line x1="86" y1="20" x2="86" y2="60" stroke="#2D2B38" stroke-width="1"/>
+  <!-- 字标 INKBIRD -->
+  <text x="104" y="45" font-family="'Anton', 'Impact', 'Arial Black', sans-serif" font-size="32" letter-spacing="3.5" fill="#F3EDE2">INKBIRD</text>
+  <!-- 工业分隔符与副标 -->
+  <polygon points="262,34 267,39 262,44 257,39" fill="#F43D3F"/>
+  <text x="277" y="43" font-family="'Geist Mono', 'SF Mono', 'Menlo', monospace" font-size="11" letter-spacing="1.5" fill="#918F9E">SYSTEM TOOLKIT</text>
+  <text x="104" y="61" font-family="'Geist Mono', 'SF Mono', 'Menlo', monospace" font-size="9.5" letter-spacing="1.2" fill="#5D5B66">// PROC · FILES · CLIPBOARD</text>
+</svg>
